@@ -37,8 +37,32 @@ python main.py
 
 
 ##  Screenshots
-
 Screenshots are available in the screenshots folder.
+## Project Screenshots
+
+### Project structure
+![Project_structure](screenshots/project_structure1.png)
+
+### Main Menu
+![Menu](screenshots/menu.png)
+
+### Add Student
+![Add Student](screenshots/add_student.png)
+
+### View Students
+![View Students](screenshots/view_students.png)
+
+### Search Student
+![Search Student](screenshots/search_student.png)
+
+### Update Student
+![Update Student](screenshots/update_student.png)
+
+### Update Record
+![Update Record](screenshots/update_record.png)
+
+### Delete Student
+![Delete Student](screenshots/delete_student.png)
 
 ##  Author
 
